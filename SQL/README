@@ -1,1 +1,18 @@
-This folder contains the SQL Querries
+# SQL Analysis
+
+This folder contains all SQL scripts used in the E-Commerce Executive Dashboard project.
+
+## Contents
+
+- Database Creation
+- Table Creation
+- Data Import
+- Business KPI Queries
+- Sales Analysis
+- Customer Analysis
+- Product Analysis
+- Window Functions
+- CTEs
+- Advanced Business Queries
+
+Database: PostgreSQL
